@@ -39,20 +39,20 @@ Obviously all of this is not officially certified by the chess authorities, howe
 ![](https://miro.medium.com/max/1280/1*BmIHlhaumM5jtVwtfSUSKQ.jpeg)
 
 
-Riassunto delle funzioni logistiche di Synergy-Chess
+**Riassunto delle funzioni logistiche di Synergy-Chess**
 
 per scegliere una singola mossa da inviare alla GUI di scacchi il programma impone una serie di condizioni posizionate in ordine cronologico, cosicchè quando incontra una condizione che corrisponde il sistema sceglie quella mossa e le condizioni successive vengono ignorate.
 
-Il prioritario sistema di verifica si basa sulla maggioranza assoluta di mosse uguali fra i primi 7 chess engines, poi eventualmente subentra la verifica di maggioranza assoluta secondaria che prevede anche il risultato del chess engine numero 8
+**Il prioritario sistema di verifica** si basa sulla maggioranza assoluta di mosse uguali fra i primi 7 chess engines, poi eventualmente subentra la verifica di maggioranza assoluta secondaria che prevede anche il risultato del chess engine numero 8
 
-Se i  2 livelli di maggioranza falliscono esiste quasi sicuramente una situazione di parità, quindi il programma esplora tutte le combinazioni generate dai primi 7 chess engines che possono formare una situazione di parità dando la precedenza ai gruppi formati da 3 chess engines, e se trova una corrispondenza il programma applica la differenza di punteggio posizionale fra i gruppi in parità premiando ovviamente la mossa con il punteggio più alto.
+**Se i  2 livelli di maggioranza** falliscono esiste quasi sicuramente una situazione di parità, quindi il programma esplora tutte le combinazioni generate dai primi 7 chess engines che possono formare una situazione di parità dando la precedenza ai gruppi formati da 3 chess engines, e se trova una corrispondenza il programma applica la differenza di punteggio posizionale fra i gruppi in parità premiando ovviamente la mossa con il punteggio più alto.
 
-Finally, if the first 7 chess engines all give different answers,
+**Finally**, if the first 7 chess engines all give different answers,
 in this case the move of the number 8 chess engine is rewarded,
 which in any case has a respectable ELO score, over 3400 ;
 this situation is possible, but it is very unlikely to occur
 
-Conclusion
+**Conclusion**
 my tests give excellent results,
 but I invite the readers of this article and all chess enthusiasts to try the free and open source program Synergy-Chess, also, if any chess GUI author wanted to test the system and then implement it in their GUI it would be great because this simplifies the use of the system and makes it accessible even to inexperienced computer users.
 
