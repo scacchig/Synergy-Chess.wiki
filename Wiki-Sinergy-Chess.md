@@ -54,7 +54,5 @@ this situation is possible, but it is very unlikely to occur
 my tests give excellent results,
 but I invite the readers of this article and all chess enthusiasts to try the free and open source program Synergy-Chess, also, if any chess GUI author wanted to test the system and then implement it in their GUI it would be great because this simplifies the use of the system and makes it accessible even to inexperienced computer users.
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicE4RRvkmvqteklm808JqxHmY7Fy0mE_7GSB-bp72syp_LqdKzg9SuhqM8tYcEftaH8czko0cZBpd2CKqWfI8NX0bxl_P0Rp1HO14eQRU72mkur-lFlK0dRVmrCu7gB0zHyAhBirGDy8UHOXhlvlpDTYDYTcsco5ZvMGV6uThgr1QMW3lPs0hbwJ3KIA/s945/Article.jpg)
-
 
 
