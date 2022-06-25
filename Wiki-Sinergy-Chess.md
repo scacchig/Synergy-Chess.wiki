@@ -24,5 +24,39 @@ Each chess engine has its own custom parameters, but the opening book, hash memo
 
 ![](https://miro.medium.com/max/1400/1*GgC-38bWatoAWDpvfrT_Iw.jpeg)
 
+a) every chess machine devotes more or less time to analysis
+based on the complexity of the position and the playing time available, then in simple or forced situations the chess engine analyzes with minimum depth and time and in this way saves precious seconds that can be spent in more complicated positions, therefore in these game phases the greater depth of analysis of the single chess engine is irrelevant.
+
+b) in electronic chess it is impossible to analyze all the combinations, it would take too long, but with modern CPUs it is now possible to obtain in-depth analyzes in a few seconds or at most in a few minutes in extremely complex positions.
+
+c) therefore, by virtue of the seconds saved and accumulated in the simplest situations in which analytical depth is not necessary and thanks to the processing speed of modern CPUs, it is now possible to constantly reach and exceed the Minimum Threshold relating to the depth of analysis it generates a high-level quality of responses and in a short time.
+
+d) Therefore, even if the single chess engine can have a greater depth of analysis, in a game of 15, 20 or 30 minutes this advantage is not decisive for the outcome of the duel for the theoretical reasons described above.
+
+Obviously all of this is not officially certified by the chess authorities, however the Synergy-Chess program is available for free on Github for anyone wishing to test the aforementioned theory and its performance - https://github.com/scacchig/Synergy-Chess
+
+
+![](https://miro.medium.com/max/1280/1*BmIHlhaumM5jtVwtfSUSKQ.jpeg)
+
+
+Riassunto delle funzioni logistiche di Synergy-Chess
+
+per scegliere una singola mossa da inviare alla GUI di scacchi il programma impone una serie di condizioni posizionate in ordine cronologico, cosicchè quando incontra una condizione che corrisponde il sistema sceglie quella mossa e le condizioni successive vengono ignorate.
+
+Il prioritario sistema di verifica si basa sulla maggioranza assoluta di mosse uguali fra i primi 7 chess engines, poi eventualmente subentra la verifica di maggioranza assoluta secondaria che prevede anche il risultato del chess engine numero 8
+
+Se i  2 livelli di maggioranza falliscono esiste quasi sicuramente una situazione di parità, quindi il programma esplora tutte le combinazioni generate dai primi 7 chess engines che possono formare una situazione di parità dando la precedenza ai gruppi formati da 3 chess engines, e se trova una corrispondenza il programma applica la differenza di punteggio posizionale fra i gruppi in parità premiando ovviamente la mossa con il punteggio più alto.
+
+Finally, if the first 7 chess engines all give different answers,
+in this case the move of the number 8 chess engine is rewarded,
+which in any case has a respectable ELO score, over 3400 ;
+this situation is possible, but it is very unlikely to occur
+
+Conclusion
+my tests give excellent results,
+but I invite the readers of this article and all chess enthusiasts to try the free and open source program Synergy-Chess, also, if any chess GUI author wanted to test the system and then implement it in their GUI it would be great because this simplifies the use of the system and makes it accessible even to inexperienced computer users.
+
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicE4RRvkmvqteklm808JqxHmY7Fy0mE_7GSB-bp72syp_LqdKzg9SuhqM8tYcEftaH8czko0cZBpd2CKqWfI8NX0bxl_P0Rp1HO14eQRU72mkur-lFlK0dRVmrCu7gB0zHyAhBirGDy8UHOXhlvlpDTYDYTcsco5ZvMGV6uThgr1QMW3lPs0hbwJ3KIA/s945/Article.jpg)
+
 
 
