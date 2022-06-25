@@ -1,0 +1,1 @@
+![](https://4.bp.blogspot.com/-jgm-hbooeps/YCkr8Wrvl5I/AAAAAAAAACw/nLTpAmjNrE0ooJi-Urycvko6IeyXk2RuwCK4BGAYYCw/w1440/Intestazione.png)
